@@ -1,0 +1,3 @@
+-keep class * extends io.github.libxposed.api.XposedModule { public <init>(); }
+-keep class ua.oneui.expressiveqs.xposed.** { *; }
+-dontwarn io.github.libxposed.**

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">One UI Expressive QS</string>
+    <string name="xposed_description">Google Pixel Material Design 3 Expressive Quick Settings overlay for Samsung One UI 9 (libxposed API 102).</string>
+    <string name="status_connected">Підключено до LSPosed (API 102 • Remote Preferences активні)</string>
+    <string name="status_disconnected">Сервіс LSPosed не підключено — активуйте модуль у LSPosed для com.android.systemui</string>
+    <string name="restart_systemui">Перезапустити System UI (root)</string>
+    <string name="restart_sent">Запит на перезапуск System UI надіслано</string>
+    <string name="restart_failed">Не вдалося перезапустити System UI. Перевірте root-права або перезавантажте пристрій.</string>
+</resources>
